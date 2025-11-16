@@ -77,7 +77,7 @@
 
 - **LinkedIn:** <https://www.linkedin.com/in/bolakale-o-800095342/>  
 - **Email:** <mobollakale@gmail.com>  
-- **Portfolio:** <N/A>
+- **Portfolio:** 
 
 ---
 
